@@ -1,5 +1,22 @@
 [
   {
+    "title": "Universal scaling law",
+    "img": "./paperimages/universal-scaling-law.png",
+    "author": "Zhiqi Bu, <b>Junlin Han</b>, Zeyuan Allen-Zhu, Ashok Cutkosky, Aaron Defazio, Mike Lewis, Lin Xiao",
+    "note": "Preprint, 2026",
+    "link": [
+      [
+        "https://arxiv.org/abs/2611.35517",
+        "arXiv"
+      ],
+      [
+        "https://arxiv.org/pdf/2611.35517",
+        "PDF"
+      ]
+    ],
+    "highlight": true
+  },
+  {
     "title": "Towards Physics of Multimodal Pretraining: Knowledge Flow, Modality Synergy, Early Unification, and Recipes",
     "img": "./paperimages/physics_mm_pretrain.png",
     "author": "<b>Junlin Han</b>, Shengbang Tong, David Fan, Minghao Chen, Philip Torr, Filippos Kokkinos, Mike Lewis",
