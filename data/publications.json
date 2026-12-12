@@ -12,6 +12,10 @@
       [
         "https://arxiv.org/pdf/2611.35517",
         "PDF"
+      ],
+      [
+        "https://hub.baai.ac.cn/view/60270",
+        "量子位"
       ]
     ],
     "highlight": true
@@ -33,6 +37,10 @@
       [
         "https://arxiv.org/pdf/2608.05000",
         "PDF"
+      ],
+      [
+        "https://www.sohu.com/a/1070511446_354973",
+        "DeepTech 深科技"
       ]
     ],
     "highlight": true
@@ -257,6 +265,10 @@
       [
         "https://arxiv.org/pdf/2509.26625.pdf",
         "PDF"
+      ],
+      [
+        "https://finance.sina.cn/tech/2025-10-11/detail-inftnuer0557339.d.html",
+        "机器之心"
       ]
     ],
     "highlight": true
@@ -282,6 +294,14 @@
       [
         "https://github.com/facebookresearch/vfusion3d",
         "Code"
+      ],
+      [
+        "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-driven-technique-can-generate-quality-3d-assets-from-2d-images-in-seconds",
+        "Tom’s Hardware"
+      ],
+      [
+        "https://venturebeat.com/ai/meta-vfusion3d-a-leap-forward-in-ai-powered-3d-content-creation",
+        "VentureBeat"
       ]
     ],
     "highlight": true
@@ -566,6 +586,14 @@
       [
         "https://github.com/Chuny1/3DGPT",
         "Code"
+      ],
+      [
+        "https://cloud.tencent.com/developer/article/2351931",
+        "新智元"
+      ],
+      [
+        "https://venturebeat.com/business/researchers-unveil-3d-gpt-an-ai-that-can-generate-3d-worlds-from-simple-text-commands",
+        "VentureBeat"
       ]
     ],
     "highlight": false
