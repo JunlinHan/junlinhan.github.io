@@ -48,7 +48,10 @@ def row(pub: dict) -> str:
         media = f'<video autoplay loop muted playsinline><source src="{pub["img"]}" type="video/mp4"></video>'
     else:
         media = f'<img src="{pub["img"]}" alt="Teaser for {pub["title"]}" loading="lazy">'
-    links = " ".join(f'<a href="{url}" target="_blank">[{label}]</a>' for url, label in pub["link"])
+    links = " ".join(
+        f'<a href="{escape(url, quote=True)}" target="_blank">[{label}]</a>'
+        for url, label in pub["link"]
+    )
     title_class = "pub-title highlight" if pub["highlight"] else "pub-title"
     return f"""          <tr>
             <td class="pub-media"><div class="pub-thumb">{media}</div></td>
